@@ -1,4 +1,27 @@
-- 👋 Hi, I’m Tianshan, Data Scientist at GSK UK, processing biological and chemical data for molecule design.
-- Currently learning TypeScript, it is hard
-- Use Orgmode, seriously.
+* Hi there, I’m Tianshan! 👋
 
+I'm a **Data Scientist at GSK UK**, specializing in processing biological and chemical data for molecule design.
+
+** 🔭 Current Focus
+- 🧬 Designing data pipelines for biological data
+- 💻 Exploring "vibe coding"
+- 📘 Learning **TypeScript** (finding it challenging but rewarding!)
+- 📝 Advocating for **Org-mode** - seriously, give it a try.
+
+** 🛠 Tech Stack
+#+BEGIN_EXPORT html
+<div align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" height="50" alt="Python" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png" height="50" alt="SQL" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" height="50" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Org-mode-unicorn.svg" height="50" alt="Org-mode" />
+</div>
+#+END_EXPORT
+
+** 📊 GitHub Stats
+#+BEGIN_EXPORT html
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lts33&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lts33&layout=compact&theme=radical" alt="Top Languages" />
+</div>
+#+END_EXPORT
